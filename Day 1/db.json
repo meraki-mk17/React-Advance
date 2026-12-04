@@ -1,0 +1,25 @@
+{
+  "students": [
+    {
+      "name": "Hissa",
+      "study": "BDS",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Afna",
+      "study": "Afsal-ul-looma"
+    },
+    {
+      "id": "5",
+      "name": "Thanha",
+      "study": "Digital Marketing"
+    },
+    {
+      "id": "6",
+      "name": "Vahidha",
+      "study": "Aerocraft Engineer"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

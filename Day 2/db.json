@@ -1,0 +1,30 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Amna",
+      "address": "Calicut"
+    },
+    {
+      "id": "2",
+      "name": "Hissa",
+      "address": "Puthiyara"
+    },
+    {
+      "name": "Afna",
+      "address": "Calicut",
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "name": "Jumnasiya",
+      "address": "Perambra"
+    },
+    {
+      "id": "5",
+      "name": "Raja",
+      "address": "Vadakkara"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
