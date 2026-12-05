@@ -39,14 +39,14 @@ function App(){
   async function updateStudent(e){
     e.preventDefault();
 
-    const updateStudent = {
+    const updatedStudent = {
       name,
       address
     }
     try{
       const resl = await axios.put(
         `http://localhost:8000/students/${edit}`,
-        updateStudent
+        updatedStudent
       );
 
       setStudent(prev => prev.map (student => student.id === edit ? resl.data : student));
